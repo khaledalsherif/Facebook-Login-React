@@ -1,16 +1,31 @@
-# React + Vite
+# Facebook Clone - Authentication UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Facebook Login and Registration UI built with **React**, **React Router**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Responsive Design:** Optimized for mobile, tablet, and desktop screens.
+- **Client-Side Routing:** Built using `react-router` for smooth navigation between Login, Register, and Welcome pages.
+- **Interactive Forms:** Form state handling with `useState`, dynamic show/hide password toggle, and input validations.
+- **Confetti Animation:** Visual celebration on successful login via `canvas-confetti`.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend Framework:** React.js
+- **Styling:** Tailwind CSS
+- **Routing:** React Router v6
+- **Build Tool:** Vite / Create React App
 
-## Expanding the ESLint configuration
+## 🔒 Demo Credentials
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To test the login authentication flow, use the following credentials:
+
+- **Email:** `admin@test`
+- **Password:** `admin@test`
+
+## 📦 Getting Started Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/khaledalsherif/Facebook-Login-React.git](https://github.com/khaledalsherif/Facebook-Login-React.git)
+   ```
